@@ -1,0 +1,4 @@
+github.com/hitechcloudvn/hitechcloud-go-core v0.1.0 h1:1zrWlyhtRcPz39JdQjjaYk0SUxLJH6ScHyye0I1teMU=
+github.com/hitechcloudvn/hitechcloud-go-core v0.1.0/go.mod h1:Q3qv3e4bcLk3D7xuLuCBjNBGsemOPmHz8snVMGvDA/M=
+github.com/hitechcloudvn/hitechcloud-payconnect-sdk/go v0.1.0 h1:+ELaSBBlyfHexfaNHZBfbhTQdbQvMecCxQbEfwDl5wI=
+github.com/hitechcloudvn/hitechcloud-payconnect-sdk/go v0.1.0/go.mod h1:Mw5N9sgPJ8aSJ7uogpt2AGq9MLIl8cpIKqQ5ruGL5fM=
