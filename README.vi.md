@@ -1,8 +1,23 @@
-# HiTechCloud Pay Connect cho các framework web Go
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud Pay Connect cho Go web: Webhook HiTechCloud Pay Connect đã kiểm chữ ký cho net/http, Gin, Echo và Fiber"></p>
 
-[English](README.md)
+# HiTechCloud Pay Connect cho Go web
 
-Gói tích hợp Go cho webhook [HiTechCloud Pay Connect](https://developers.hitechcloud.vn/sdk) và [SDK Go HiTechCloud Pay Connect](https://github.com/hitechcloudvn/hitechcloud-payconnect-sdk): middleware net/http ở module gốc, adapter Gin, Echo v5 và Fiber v3 ở các module con, xây trên [`hitechcloud-go-core`](https://github.com/hitechcloudvn/hitechcloud-go-core).
+[English](README.md) · **Tiếng Việt**
+
+Middleware Go nhận webhook từ HiTechCloud Pay Connect. Middleware kiểm chữ ký, đọc sự kiện rồi mới gọi handler của bạn, nhờ đó bạn đánh dấu đơn đã trả mà biết chắc ai gửi. Gói còn chia sẻ một client SDK giữa các handler. Dành cho dịch vụ Go dùng net/http, Gin, Echo v5 hoặc Fiber v3; module gốc cần Go 1.21 trở lên.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-payconnect-go-web-vi.pptx), [PDF](docs/presentation/hitechcloud-payconnect-go-web-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Webhook thanh toán trong Go: Kiểm chữ ký; Sự kiện đã đọc; Bốn framework; Client dùng chung; Lỗi rõ ràng; Cấu hình từ biến môi trường"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Có sự kiện → Middleware kiểm tra → Handler chạy → Yêu cầu sai bị chặn"></p>
+
+## Các module
+
+[![CI](https://github.com/hitechcloudvn/hitechcloud-payconnect-go-web/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-payconnect-go-web/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 | Module | Đường dẫn import |
 | --- | --- |
@@ -10,6 +25,8 @@ Gói tích hợp Go cho webhook [HiTechCloud Pay Connect](https://developers.hit
 | Gin | `github.com/hitechcloudvn/hitechcloud-payconnect-go-web/gin` (package `payconnectgin`) |
 | Echo v5 | `github.com/hitechcloudvn/hitechcloud-payconnect-go-web/echo` (package `payconnectecho`) |
 | Fiber v3 | `github.com/hitechcloudvn/hitechcloud-payconnect-go-web/fiber` (package `payconnectfiber`) |
+
+Xây trên [`hitechcloud-go-core`](https://github.com/hitechcloudvn/hitechcloud-go-core) và client Go trong [SDK HiTechCloud Pay Connect](https://github.com/hitechcloudvn/hitechcloud-payconnect-sdk). Mỗi adapter là một module riêng nên dịch vụ net/http không phải tải framework khác.
 
 ## Cài đặt
 
@@ -85,3 +102,7 @@ Mỗi bản phát hành gắn tag cho mọi module: `v0.1.0`, `gin/v0.1.0`, `ech
 ## Giấy phép
 
 MIT, xem [LICENSE](LICENSE).
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.md)

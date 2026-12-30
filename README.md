@@ -1,8 +1,23 @@
-# HiTechCloud Pay Connect for Go web frameworks
+<p align="center"><img src="docs/presentation/images/banner-en.png" alt="HiTechCloud Pay Connect for Go web: Verified HiTechCloud Pay Connect webhooks for net/http, Gin, Echo and Fiber"></p>
 
-[Tiếng Việt](README.vi.md)
+# HiTechCloud Pay Connect for Go web
 
-Go integration for [HiTechCloud Pay Connect](https://developers.hitechcloud.vn/sdk) webhooks and the [HiTechCloud Pay Connect Go SDK](https://github.com/hitechcloudvn/hitechcloud-payconnect-sdk): net/http middleware in the root module, Gin, Echo v5 and Fiber v3 adapters in sub-modules, built on [`hitechcloud-go-core`](https://github.com/hitechcloudvn/hitechcloud-go-core).
+**English** · [Tiếng Việt](README.vi.md)
+
+Go middleware that receives webhooks from HiTechCloud Pay Connect. It checks the signature, parses the event and only then calls your handler, so you can mark the order as paid with confidence in the sender. It also shares one SDK client between handlers. For Go services built with net/http, Gin, Echo v5 or Fiber v3; the root module needs Go 1.21 or newer.
+
+**Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-payconnect-go-web-en.pptx), [PDF](docs/presentation/hitechcloud-payconnect-go-web-en.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="Payment webhooks in Go: Signature check; Parsed events; Four frameworks; Shared client; Clear failures; Settings from the environment"></p>
+
+## How it works
+
+<p align="center"><img src="docs/presentation/images/flow-en.png" alt="Event happens → The middleware checks it → Handler runs → Bad requests stop"></p>
+
+## Modules
+
+[![CI](https://github.com/hitechcloudvn/hitechcloud-payconnect-go-web/actions/workflows/ci.yml/badge.svg)](https://github.com/hitechcloudvn/hitechcloud-payconnect-go-web/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 | Module | Import path |
 | --- | --- |
@@ -10,6 +25,8 @@ Go integration for [HiTechCloud Pay Connect](https://developers.hitechcloud.vn/s
 | Gin | `github.com/hitechcloudvn/hitechcloud-payconnect-go-web/gin` (package `payconnectgin`) |
 | Echo v5 | `github.com/hitechcloudvn/hitechcloud-payconnect-go-web/echo` (package `payconnectecho`) |
 | Fiber v3 | `github.com/hitechcloudvn/hitechcloud-payconnect-go-web/fiber` (package `payconnectfiber`) |
+
+Built on [`hitechcloud-go-core`](https://github.com/hitechcloudvn/hitechcloud-go-core) and the Go client of the [HiTechCloud Pay Connect SDK](https://github.com/hitechcloudvn/hitechcloud-payconnect-sdk). Each adapter is a separate module, so a net/http service does not download the other frameworks.
 
 ## Installation
 
@@ -85,3 +102,7 @@ Releases tag every module: `v0.1.0`, `gin/v0.1.0`, `echo/v0.1.0`, `fiber/v0.1.0`
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Project documents
+
+[License](LICENSE) · [Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
